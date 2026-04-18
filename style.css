@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+body {
+
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  margin: 0 ;
+  background: gray;
+  padding: 0;
+}
+
+
+header{
+
+    padding: 20px 20px 20px 20px ;  /* top right bottom left */
+    margin: 10px 0px 0px 0px;
+    text-align: center;
+    background: wheat;       /* removes underline only */
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a{
+    text-decoration: none;
+    color:rgb(16, 28, 136);
+    background-color: rgb(62, 141, 98);
+     padding: 8px;
+     border-radius: 12px;
+}
+
+nav a:hover{
+   text-decoration: underline;
+   color: rgb(187, 185, 87);
+   transition: all 0.5s ;
+}
+
+.part-one   {
+    padding: 20px;
+    margin: 30px;
+    color: rgb(91, 33, 146);
+}
+
+.part-one a{
+    text-decoration: none;
+    color: rgb(49, 52, 109);
+}
+
+.part-one a:hover{
+transition: all 0.8s;
+text-decoration:underline;
+color: rgb(46, 46, 176);
+}
+
+.part-two   {
+    padding: 20px;
+    margin: 30px;
+    color: rgb(91, 33, 146);
+}
+
+.part-two a{
+    text-decoration: none;
+    color: rgb(49, 52, 109);
+}
+
+.part-two a:hover{
+transition: all 0.8s;
+text-decoration:underline;
+color: rgb(46, 46, 176);
+}
+
+.part-three   {
+    padding: 20px;
+    margin: 30px;
+    color: rgb(91, 33, 146);
+    flex-wrap: wrap;
+}
+
+.part-three a{
+    text-decoration: none;
+    color: rgb(49, 52, 109);
+}
+
+.part-three a:hover{
+transition: all 0.8s;
+text-decoration:underline;
+color: rgb(46, 46, 176);
+}
+
+
+.part-a   {
+    padding: 20px;
+    margin: 30px;
+    display: inline-block;
+    flex-wrap: wrap;
+}
+
+.part-a li{
+    text-decoration: none;
+    color: rgb(34, 42, 196);
+}
+
+.part-a li:hover{
+transition: all 0.8s;
+text-decoration:underline;
+color: rgb(8, 8, 59);
+}
+
+footer {
+    background: yellowgreen;
+    margin: 0;
+    padding: 0;
+}
+
+footer div {
+    display: inline-block;
+    color: rgb(25, 78, 78);
+    
+}
+
+footer li  {
+ list-style: none;    
+
+
+}
+
+footer li:hover{
+transition: all 0.7s;
+color: black;
+
+}
